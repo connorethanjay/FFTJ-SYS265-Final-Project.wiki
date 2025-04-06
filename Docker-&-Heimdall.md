@@ -61,3 +61,29 @@ docker --version
 ***
 
 # Heimdall install 
+
+The official docker page for Heimdall can be found here:[Heimdall](https://hub.docker.com/r/linuxserver/heimdall) <br>
+
+1. Start by making a directory for Heimdall:
+   ```
+   mkdir -p ~/heimdall-docker/config
+   cd ~/heimdall-docker
+   ```
+2. Now create a ``docker-compose.yml`` file and use this configuration:
+  ```
+services:
+  heimdall:
+    image: lscr.io/linuxserver/heimdall:latest
+    container_name: heimdall
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/New_York
+    volumes:
+      - ./config:/config
+    ports:
+      - "80:80"
+      - "443:443"
+    restart: unless-stopped
+   ```
+> Make sure the PUID/PGID match your Ubuntu user's ID. You can check the user id with ``id``.
