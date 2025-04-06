@@ -8,7 +8,7 @@ network:
   ethernets:
     ens160: 
       addresses:
-        - 172.16.1.5/24  # Your desired static IP
+        - 172.16.1.5/24
       nameservers:
         search: [fftj.local]
         addresses: [172.16.1.12, 172.16.1.13]
