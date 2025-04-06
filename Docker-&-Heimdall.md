@@ -1,4 +1,4 @@
-## Setting up Docker01 on Ubuntu VM
+## Setting up Docker on Ubuntu VM
 
 Netplan configurations:
 ```
