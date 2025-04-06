@@ -1,4 +1,4 @@
-## Setting up Docker on Ubuntu VM
+### Setting up Docker on Ubuntu VM
 
 Netplan configurations:
 ```
@@ -52,3 +52,7 @@ Then update and install docker
 sudo apt update
 sudo apt install -y docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
+
+***
+
+# Heimdall install 
