@@ -39,7 +39,7 @@ sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/docker-archive-keyring.gpg docker.g
 rm docker.gpg
 ```
 
-Setting up the repository using a slightly different approach:
+ **Setting up the repository using a slightly different approach:**
 ```
 # Determine Ubuntu version codename
 UBUNTU_CODENAME=$(lsb_release -cs)
@@ -47,12 +47,12 @@ UBUNTU_CODENAME=$(lsb_release -cs)
 # Add the repository without GPG verification in the sources.list entry
 echo "deb [arch=$(dpkg --print-architecture)] https://download.docker.com/linux/ubuntu $UBUNTU_CODENAME stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
-Update and install docker
+ **Update and install docker:**
 ```
 sudo apt update
 sudo apt install -y docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
-Verify
+ **Verify:**
 ```
 sudo systemctl status docker
 docker --version
@@ -62,14 +62,14 @@ docker --version
 
 # Heimdall install 
 
-The official docker page for Heimdall can be found here:[Heimdall](https://hub.docker.com/r/linuxserver/heimdall) <br>
+The official docker page for Heimdall can be found here: [Heimdall](https://hub.docker.com/r/linuxserver/heimdall) <br>
 
-1. Start by making a directory for Heimdall:
+ 1. **Start by making a directory for Heimdall:**
    ```
    mkdir -p ~/heimdall-docker/config
    cd ~/heimdall-docker
    ```
-2. Now create a ``docker-compose.yml`` file and use this configuration:
+ 2. **Now create a ``docker-compose.yml`` file and use this configuration:**
   ```
 services:
   heimdall:
@@ -87,3 +87,17 @@ services:
     restart: unless-stopped
    ```
 > Make sure the PUID/PGID match your Ubuntu user's ID. You can check the user id with ``id``.
+
+ 3. **Start the Heimdall Container:**
+```
+sudo docker compose up -d
+```
+
+ 4. **Verify:**
+```
+docker ps
+```
+
+Page should be accessible now from `172.16.1.5`
+![image](https://github.com/user-attachments/assets/65ac0a94-90e1-4e50-ac84-8d66b183a9ba)
+
