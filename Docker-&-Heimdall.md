@@ -47,10 +47,15 @@ UBUNTU_CODENAME=$(lsb_release -cs)
 # Add the repository without GPG verification in the sources.list entry
 echo "deb [arch=$(dpkg --print-architecture)] https://download.docker.com/linux/ubuntu $UBUNTU_CODENAME stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
-Then update and install docker
+Update and install docker
 ```
 sudo apt update
 sudo apt install -y docker-ce docker-ce-cli containerd.io docker-compose-plugin
+```
+Verify
+```
+sudo systemctl status docker
+docker --version
 ```
 
 ***
