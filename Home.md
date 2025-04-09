@@ -52,11 +52,11 @@
 ### Milestone 3
 | Task | Description |
 |------|-------------|
-| [x] Docker service is deployed| Systems can talk to one another and route to the internet |
-| [ ] Domain Users are created| Domain Users all work and have correct permissions |
-| [ ] Domain Joined| WKS1 and WKS2 both domain joined |
-| [ ] Redundant ADDS| This means that either can be down and that domain services are still provided |
-| [ ] Documentation Updated | Github is updated and tasks are updated |
+| [x] Docker service is deployed| Heimdall is able to be deployed |
+| [ ] DFS based profiles| DFS (Distributed File System) can be used to logically group file shares across multiple servers |
+| [ ] Ansible Services| Ansible Services working and verified |
+| [ ] Ansible Users| Ansible has correct users and permissions|
+| [ ] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
 
 
 
