@@ -18,3 +18,5 @@
 | [[MGMT02]] | Ansible Controller VM |
 | [[Docker01]] | Docker Server - Heimdall Deployment|
 | [[Util]] | Application Provisioning VM |
+| [[WKS01]] | Workstation VM #1 |
+| [[WKS02]] | Workstation VM #2 |
