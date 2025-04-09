@@ -57,6 +57,8 @@
 | [ ] Ansible Services| Ansible Services working and verified |
 | [ ] Ansible Users| Ansible has correct users and permissions|
 | [ ] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
+| [ ] Final Documentation Complete| Github is updated and tasks are updated |
+
 
 
 
