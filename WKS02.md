@@ -1,6 +1,6 @@
 ## WKS02-fftj.fftj.local
 
-WKS02 acts as a second desktop computer for the FFTJ domain. It is primarily accessed using a domain user account.
+WKS02 acts as one of two desktop computers for the FFTJ domain. It is primarily accessed using a domain user account.
 
 
 ## Desktop Wallpaper (Applied with Domain Group Policy Object)
