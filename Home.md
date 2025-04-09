@@ -20,3 +20,46 @@
 | [[Util]] | Application Provisioning VM |
 | [[WKS01]] | Workstation VM #1 |
 | [[WKS02]] | Workstation VM #2 |
+
+
+***
+# ✅ Project Tasks
+
+
+### Milestone 1
+| Task | Description |
+|------|-------------|
+| [x] Routing Works| Systems can talk to one another and route to the internet |
+| [ ] Domain Users are created| Domain Users all work and have correct permissions |
+| [ ] Domain Joined| WKS1 and WKS2 both domain joined |
+| [ ] Redundant ADDS| This means that either can be down and that domain services are still provided |
+| [ ] Documentation Updated | Github is updated and tasks are updated |
+
+
+
+### Milestone 2
+| Task | Description |
+|------|-------------|
+| [x] Redundant Linux DHCP works| Linux DHCP is verified and working |
+| [ ] Ansible Controller and nodes are configured| Verify that Ansible is working with windows computers |
+| [ ] Util is domain joined| Join to the fftj.local |
+| [ ] MGMT02 configured | Github updated with documentation and MGMT02 is working |
+| [ ] Documentation Updated | Github is updated and tasks are updated |
+
+
+
+
+### Milestone 3
+| Task | Description |
+|------|-------------|
+| [x] Docker service is deployed| Systems can talk to one another and route to the internet |
+| [ ] Domain Users are created| Domain Users all work and have correct permissions |
+| [ ] Domain Joined| WKS1 and WKS2 both domain joined |
+| [ ] Redundant ADDS| This means that either can be down and that domain services are still provided |
+| [ ] Documentation Updated | Github is updated and tasks are updated |
+
+
+
+
+
+
