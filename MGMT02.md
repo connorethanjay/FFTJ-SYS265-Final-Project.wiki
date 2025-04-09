@@ -1,4 +1,4 @@
-### Setting up Docker on Ubuntu VM
+### Setting up MGMT02 on Ubuntu 
 
 Netplan configurations:
 ```
