@@ -2,7 +2,17 @@
 
 <img src=https://github.com/user-attachments/assets/fa3768a6-4fee-4580-9075-c4dc57f7d1f5 width=70%>
 
-| Hosts  | Second Header |
+## Hosts
+
+| Hosts  | Purpose |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| [[DC01]] | Primary Domain Controller  |
+| [[DC02]] | Secondary Domain Controller  |
+| [[DHCP01]] | Primary DHCP Server |
+| [[DHCP02]] | Secondary DHCP Server  |
+| [[DFS01]] | Primary Distributed File Server |
+| [[DFS01]] | Secondary Distributed File Server  |
+| [[MGMT01]] | Active Directory / Windows MGMT Server|
+| [[MGMT02]] | Ansible Controller VM |
+| [[Docker01]] | Docker Server - Heimdall Deployment|
+| [[Util]] | Application Provisioning VM |
