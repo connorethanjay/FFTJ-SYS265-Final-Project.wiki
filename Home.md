@@ -2,7 +2,7 @@
 
 ## Topology
 
-<img src=https://github.com/user-attachments/assets/fa3768a6-4fee-4580-9075-c4dc57f7d1f5 width=90%>
+<img src=https://github.com/user-attachments/assets/023be61c-9709-4fd6-9b50-419fe028bf2a width=90%>
 
 ## Hosts
 
