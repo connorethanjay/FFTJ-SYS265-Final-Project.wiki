@@ -25,6 +25,7 @@
 ***
 # ✅ Project Tasks
 
+[RVTM Table](https://github.com/connorethanjay/FFTJ-SYS265-Final-Project/blob/main/RVTM.md) (Videos)
 
 ### Milestone 1
 | Task | Description |
