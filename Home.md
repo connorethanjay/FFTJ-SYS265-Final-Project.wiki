@@ -32,8 +32,8 @@
 |------|-------------|
 | [x] Routing Works| Systems can talk to one another and route to the internet |
 | [ ] Domain Users are created| Domain Users all work and have correct permissions |
-| [ ] Domain Joined| WKS1 and WKS2 both domain joined |
-| [ ] Redundant ADDS| this means that either can be down and that domain services are still provided |
+| [x] Domain Joined| WKS1 and WKS2 both domain joined |
+| [x] Redundant ADDS| this means that either can be down and that domain services are still provided |
 | [x] Documentation Updated | Github is updated and tasks are updated |
 
 
