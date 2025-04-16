@@ -9,7 +9,11 @@
 
 ## Forward and Reverse Lookup Zone
 
-![Forward and Reverse Lookup](https://github.com/user-attachments/assets/fd8dde2f-e1d4-4821-a13d-186de49a153a)
+![{7CD3CEDA-3A4A-4CCB-AB6E-2A6653E02A01}](https://github.com/user-attachments/assets/121c10cc-b3c3-4091-a2a1-60516c3fbc79)
+
+
+![{E385FAB1-876C-4711-9FAE-2A13F0CC4F9B}](https://github.com/user-attachments/assets/838125c3-1506-4992-98e9-0ba55aa31b44)
+
 
 
 
