@@ -16,3 +16,19 @@ network:
         - to: default
           via: 172.16.1.2
 ```
+Ansible playbook
+```
+- name: Linux Connectivity Check
+  hosts: linux
+  become: true
+  tasks:
+    - name: Ping Linux nodes
+      ansible.builtin.ping:
+
+- name: Windows Connectivity Check
+  hosts: windows
+  gather_facts: false
+  tasks:
+    - name: Ping Windows nodes
+      ansible.windows.win_ping:
+```
