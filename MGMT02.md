@@ -47,3 +47,15 @@ Ansible add domain user file Domain Yml
         state: present
         domain: "fftj.local"
 ```
+
+add_domain_user.yml 
+
+```
+- name: Windows Domain User
+  hosts: windows
+  gather_facts: no
+  tasks: 
+    - name: Create User HEROBOB
+      win_shell: new-ADUser -Name "HEROBOB" - AccountPassword (ConvertTo-SecureString "StrongP@$$w0rd123!" -AsPlainText) -Enabled $true
+
+```
