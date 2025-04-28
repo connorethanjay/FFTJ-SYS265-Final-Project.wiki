@@ -109,13 +109,158 @@ DFS02-fftj ansible_host=172.16.1.17 ansible_user=deployer ansible_password=Maker
 
 ```
 
+playbook2.yml
 
+```
 
+---
+- name: installing yum package
+  hosts: linux
+  become: yes
+  tasks: 
+    - name: installing tmux
+      ansible.builtin.yml:
+        name: tmux
+        state: present
 
+```
 
+windomainuser.yml
 
+```
 
+- name: Add a new domain user on Windows Domain
+  hosts: windows
+  gather_facts: yes
+  tasks:
+    - name: Add a new domain user to the domain
+      community.windows.win_domain_user:
+        name: "fftjsbro"
+        password: "Makeer90!" 
+        state: present
+        domain_username: "deployer@fftj.local"
+        domain_password: "Maker90!"
+        path: "CN=Users,DC=fftj,DC=local"
 
+```
+
+add_user.yml
+
+```
+
+- name: Add a local linux user 
+  hosts: localhost
+  become: true 
+
+  task: 
+    - name: Create a new user
+      user:
+        name: finaluser
+        comment: "New User Account"
+        shell: /bin/bash
+        create_home: yes
+        password: '$6$rgbeNgawwP.wr/Xe$8/g4Ssw0RIz3FUruutsN9I1QIx2HYacheZIY5Pfob7p0OeOWDEq8xs97gDXI/Y5RgV0o4bPanj7RowP.NTQUH.'
+
+```
+
+hosts.ini
+
+```
+
+[windows]
+wks02-fftj ansible_host=172.16.1.101 ansible_user=deployer ansible_password=Masker90! ansible_connection=winrm ansible_port5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+
+```
+
+inventory.txt
+
+```
+
+[linux]
+util-fftj
+dhcp01-fftj
+dhcp02-fftj
+docker01-fftj
+
+[window]
+dc01-fftj ansible_host=172.16.1.12 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+dc02-fftj ansible_hosts=172.16.1.13 ansible_user_deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+dfs01-fftj ansible_host=172.16.1.16 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+DFS02-fftj ansible_host=172.16.1.17 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+
+```
+
+winhosts.txt
+
+```
+
+[window]
+dc01-fftj ansible_host=172.16.1.12 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+
+[windows.vars]
+ansible_shell_type=powershell
+
+```
+
+dockerinv.txt
+
+```
+
+[linux]
+util-fftj
+
+```
+
+inventory1.txt
+
+```
+
+[linux]
+docker01-fftj
+
+[windows]
+dc01-fftj ansible_host=172.16.1.12 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+dc02-fftj ansible_hosts=172.16.1.13 ansible_user_deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+dfs01-fftj ansible_host=172.16.1.16 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+DFS02-fftj ansible_host=172.16.1.17 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+
+```
+
+playbook1.yml nmap script install
+
+```
+
+---
+- name: Install nmap on Linux hosts
+  hosts: linux
+  become: yes
+  tasks:
+    - name: install nmap
+      ansible.builtin.apt
+        name: nmap
+        state: present
+
+```
+
+test-play.yml
+
+```
+
+- name: Linux Connectivity Check
+  hosts: Linux
+  become: true
+  tasks:
+    - name: Ping Linux nodes
+      ansible.builtin.ping:
+
+- name: Windows Connectivity Check
+  hosts: windows
+  gather_facts: true
+  tasks:
+    -name: Ping Windows nodes
+     ansible.windows.win_ping:
+
+```
 
 
 
