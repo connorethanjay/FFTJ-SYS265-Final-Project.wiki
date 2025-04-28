@@ -32,3 +32,18 @@ Ansible playbook
     - name: Ping Windows nodes
       ansible.windows.win_ping:
 ```
+
+Ansible add domain user file Domain Yml
+
+```
+- name: Add a new domain user on Windows
+  hosts: _windows
+  gather_facts: yes
+  tasks:
+    - name: Add a new domain user
+      win_user:
+        name: "fftjsbro"
+        password: "Maker90!"
+        state: present
+        domain: "fftj.local"
+```
