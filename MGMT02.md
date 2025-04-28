@@ -94,6 +94,28 @@ dockerplay.yml
 
 ``` 
 
+inventory2.txt
+
+```
+
+[linux]
+util-fftj
+
+[window]
+dc01-fftj ansible_host=172.16.1.12 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+dco2-fftj ansible_hosts=172.16.1.13 ansible_user_deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+dfs01-fftj ansible_host=172.16.1.16 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+DFS02-fftj ansible_host=172.16.1.17 ansible_user=deployer ansible_password=Maker90! ansible_connection=winrm ansible_port=5985 ansible_winrm_transport=basic ansible_winrm_server_cert_validation=ignore ansible_become=false
+
+```
+
+
+
+
+
+
+
+
 
 
 
