@@ -54,7 +54,7 @@
 | Task | Description |
 |------|-------------|
 | [x] Docker service is deployed| Heimdall is able to be deployed |
-| [ ] DFS based profiles| DFS (Distributed File System) can be used to logically group file shares across multiple servers |
+| [X] DFS based profiles| DFS (Distributed File System) can be used to logically group file shares across multiple servers |
 | [ ] Ansible Services| Ansible Services working and verified |
 | [ ] Ansible Users| Ansible has correct users and permissions|
 | [ ] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
