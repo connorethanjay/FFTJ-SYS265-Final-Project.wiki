@@ -59,3 +59,41 @@ add_domain_user.yml
       win_shell: new-ADUser -Name "HEROBOB" - AccountPassword (ConvertTo-SecureString "StrongP@$$w0rd123!" -AsPlainText) -Enabled $true
 
 ```
+
+dockerplay.yml
+
+```
+- name: Install Docker on Rocky Linux 8.6 
+  hosts: linux
+  become: true
+  tasks:
+    -name: Install required dependencies 
+     dnf:
+       name:
+         - yum-utils
+       state: present
+
+    - name: Add Docker repository
+      command: dnf config-manager -add-repo https://download.docker.com/linux/centos/docker-ce.repo
+      args:
+        creates: /etc/yum.repos.d/docker-ce.repo
+
+    - name: Install Docker packages
+      dnf:
+        name: 
+          - docker-ce
+          - docker-ce-cli
+          - containerd.io
+        state: present
+
+-name: Start and enable Docker service
+ systems: 
+   name: docker
+   state: started
+   enabled: yes
+
+``` 
+
+
+
+
