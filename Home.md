@@ -59,7 +59,7 @@
 | [X] DFS based profiles| DFS (Distributed File System) can be used to logically group file shares across multiple servers |
 | [x] Ansible Services| Ansible Services working and verified |
 | [x] Ansible Users| Ansible has correct users and permissions|
-| [x] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
+| [ ] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
 | [ ] Final Documentation Complete| Github is updated and tasks are updated |
 
 
