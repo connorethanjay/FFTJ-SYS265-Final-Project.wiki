@@ -4,11 +4,6 @@
 * DNS servers of 172.16.1.12 and 172.16.1.13
 * <img src=https://github.com/user-attachments/assets/0e9815cc-f9b9-4804-9809-1e1629f91cd9 width=60%>
 
-## Adding Active Directory
-
-
-
-
 ## Configuring DNS Records 
 
 1.) If you have not already created your forward lookup and reverse lookup zones, do so now (right click on the server of choice, and click new zone. The wizard will guide you through the process)
