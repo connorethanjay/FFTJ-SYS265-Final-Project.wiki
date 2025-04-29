@@ -1,7 +1,8 @@
 ## Network Setup
-
-
-
+* MGMT01 is assigned a static IP of 172.16.1.14 /24
+* Default Gateway of 172.16.1.2
+* DNS servers of 172.16.1.12 and 172.16.1.13
+* <img src=https://github.com/user-attachments/assets/0e9815cc-f9b9-4804-9809-1e1629f91cd9 width=60%>
 
 ## Adding Active Directory
 
@@ -10,8 +11,23 @@
 
 ## Configuring DNS Records 
 
+1.) If you have not already created your forward lookup and reverse lookup zones, do so now (right click on the server of choice, and click new zone. The wizard will guide you through the process)
+
+2.) Once done, add your hosts in the forward lookup zone. Assuming your reverse lookup zone is created, it will auto-populate pointer records as well.
+
+<img src=https://github.com/user-attachments/assets/bdbe130b-89e4-4531-960e-7c90b461e33c width=50%>
 
 ## Setting up GPO 
+
+1.) In Server Manager select "Add Roles and Features" .
+    
+2.) Select MGMT01 as your server.
+
+3.) Under server roles, select Group Policy Management under features. Then install it.
+
+4.) Next, open Group Policy Manager and configure your GPOs. Example screenshots of a GPO configured eg. the Wallpaper GPO will be pictured below.
+
+<img src=https://github.com/user-attachments/assets/b83d527b-8872-41b7-81e8-7b8c99a1e3cf width=50%>
 
 ## DFS Share
 
