@@ -27,7 +27,7 @@
 
 [RVTM Table](https://github.com/connorethanjay/FFTJ-SYS265-Final-Project/blob/main/RVTM.md) (Videos)
 
-# [Issues](https://github.com/connorethanjay/FFTJ-SYS265-Final-Project/wiki/Issues)
+[Issues](https://github.com/connorethanjay/FFTJ-SYS265-Final-Project/wiki/Issues)
 
 ### Milestone 1
 | Task | Description |
