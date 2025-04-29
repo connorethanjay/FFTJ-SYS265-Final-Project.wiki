@@ -44,9 +44,9 @@
 | Task | Description |
 |------|-------------|
 | [x] Redundant Linux DHCP works| Linux DHCP is verified and working |
-| [ ] Ansible Controller and nodes are configured| Verify that Ansible is working with windows computers |
-| [ ] Util is domain joined| Join to the fftj.local |
-| [ ] MGMT02 configured | Github updated with documentation and MGMT02 is working |
+| [x] Ansible Controller and nodes are configured| Verify that Ansible is working with windows computers |
+| [x] Util is domain joined| Join to the fftj.local |
+| [x] MGMT02 configured | Github updated with documentation and MGMT02 is working |
 | [x] Documentation Updated | Github is updated and tasks are updated |
 
 
@@ -57,9 +57,9 @@
 |------|-------------|
 | [x] Docker service is deployed| Heimdall is able to be deployed |
 | [X] DFS based profiles| DFS (Distributed File System) can be used to logically group file shares across multiple servers |
-| [ ] Ansible Services| Ansible Services working and verified |
-| [ ] Ansible Users| Ansible has correct users and permissions|
-| [ ] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
+| [x] Ansible Services| Ansible Services working and verified |
+| [x] Ansible Users| Ansible has correct users and permissions|
+| [x] Group Policy completed | Group Policy uploaded to github and users have correct permissions |
 | [ ] Final Documentation Complete| Github is updated and tasks are updated |
 
 
